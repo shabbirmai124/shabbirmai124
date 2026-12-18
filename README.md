@@ -72,9 +72,72 @@ I’m **Md Shabbir Mia**, a web and software developer who enjoys turning diffic
 </tr>
 </table>
 
-### More work
+### 📚 Project Portfolio — 50+ Projects
 
-[KajKhuji](https://github.com/shabbirmai124/KajKhuji) · [TicketGhor](https://github.com/shabbirmai124/TicketGhor-) · [Cadence](https://github.com/shabbirmai124/Cadence-Autonomous-Meeting-to-Workspace-Orchestrator) · [SyncSpace](https://github.com/shabbirmai124/SyncSpace) · [TETRA](https://github.com/shabbirmai124/TETRA) · [MedBhasha](https://github.com/shabbirmai124/MedBhasha) · [VerbiScope](https://github.com/shabbirmai124/VerbiScope)
+Browse the full portfolio of **57 public projects**, spanning web and Android apps, AI tools, games, simulations, security, and systems engineering.
+
+<details>
+<summary>Explore all projects</summary>
+
+- [AegisMCP](https://github.com/shabbirmai124/AegisMCP)
+- [AeroTick Studio](https://github.com/shabbirmai124/AeroTick-Studio)
+- [AetherGlass](https://github.com/shabbirmai124/AetherGlass-Kinetic-Magnetic-Liquid-Glass-System)
+- [AuraPay](https://github.com/shabbirmai124/AuraPay)
+- [Bangla Obijog Kendro](https://github.com/shabbirmai124/Bangla-Obijog-Kendro-)
+- [Cadence](https://github.com/shabbirmai124/Cadence-Autonomous-Meeting-to-Workspace-Orchestrator)
+- [Chronos Dysphoria](https://github.com/shabbirmai124/Chronos-Dysphoria-The-Bioluminescent-Ferrofluid-Astrolabe)
+- [Cucurbita](https://github.com/shabbirmai124/Cucurbita---Procedural-3D-Pumpkin-Studio)
+- [Multi-Campus University Network Architecture](https://github.com/shabbirmai124/Development-of-a-Multi-Campus-Subnet-Based-University-Network-Architecture)
+- [ETHERPRISM](https://github.com/shabbirmai124/ETHERPRISM-Spatial-Crystal-Studio)
+- [Event Managment](https://github.com/shabbirmai124/Event-Managment)
+- [FingerPrintVoting System](https://github.com/shabbirmai124/FingerPrintVoting-System)
+- [Finger Print Voting System](https://github.com/shabbirmai124/Finger_Print_Voting_System)
+- [FluxVision](https://github.com/shabbirmai124/FluxVision)
+- [Green Computer Lab](https://github.com/shabbirmai124/Green-computer-Lab)
+- [Gym Management System](https://github.com/shabbirmai124/Gym_management_System)
+- [HarborLine](https://github.com/shabbirmai124/HarborLine)
+- [KAIROSTASIS](https://github.com/shabbirmai124/KAIROSTASIS-The-Weight-of-a-Second)
+- [KajKhuji](https://github.com/shabbirmai124/Kajkhuji-App)
+- [Kithkeep](https://github.com/shabbirmai124/Kithkeep)
+- [Kivora](https://github.com/shabbirmai124/Kivora-Global-Climate-Intelligence-Resilience-Platform)
+- [LOCKOUT](https://github.com/shabbirmai124/LOCKOUT-Gym-Routine-Supplement-OS)
+- [Magical Forest: The Golden Compass](https://github.com/shabbirmai124/Magical-Forest-The-Golden-Compass)
+- [Market Visit Problem](https://github.com/shabbirmai124/Market_Visit_Problem)
+- [Md Shabbir Mia](https://github.com/shabbirmai124/Md-Shabbir-Mia)
+- [MedBhasha](https://github.com/shabbirmai124/MedBhasha)
+- [MetroTown: Skyline Breach](https://github.com/shabbirmai124/MetroTown-Skyline-Breach)
+- [Ostrakol](https://github.com/shabbirmai124/Ostrakol-Deterministic-Action-Firewall-Human-in-the-Loop-Veto-Gateway-and-Cryptographic-Audit-Pl)
+- [Parking Airnob](https://github.com/shabbirmai124/Parking-Airnob)
+- [Poincaré Apple Box Simulation](https://github.com/shabbirmai124/Poincar-Apple-Box-3D-Thermodynamic-Recurrence-Simulation)
+- [Project Aeon](https://github.com/shabbirmai124/Project-Aeon-Quaternary-Forward-Error-Correction-Archival-Channel-Simulator)
+- [S.H.A.M.I.A. Personal AI Companion](https://github.com/shabbirmai124/S.H.A.M.I.A.-Personal-AI-Companion)
+- [S.H.A.M.I.A. Smart Assistant](https://github.com/shabbirmai124/S.H.A.M.I.A.-Smart-Human-aligned-Assistant-Mindful-Interactive-Aid-App)
+- [SPORDHA Diagnostics](https://github.com/shabbirmai124/SPORDHA-DIAGNOSTICS-LTD-PKI-Secure-Medical-Web-Portal)
+- [SUNDERLOOM: The Shifting Vault](https://github.com/shabbirmai124/SUNDERLOOM-The-Shifting-Vault)
+- [SUNDERLOOM Unreal Engine](https://github.com/shabbirmai124/SUNDERLOOM-Unreal-Engine-5--and-C-)
+- [SajagOps](https://github.com/shabbirmai124/SajagOps)
+- [ShebaDoc](https://github.com/shabbirmai124/ShebaDoc-Bilingual-Telemedicine-Live-Chamber-Queue-Android-App)
+- [SkyGrid](https://github.com/shabbirmai124/SkyGrid-4D-Multi-Agent-Autonomous-eVTOL-Drone-Corridor-Simulator)
+- [Spell Checker Analyser](https://github.com/shabbirmai124/Spell-Checker-Analyser-)
+- [Stillpress](https://github.com/shabbirmai124/Stillpress-Anti-Doomscroll-News-Synthesizer)
+- [SyncSpace](https://github.com/shabbirmai124/SyncSpace)
+- [TETRA](https://github.com/shabbirmai124/TETRA)
+- [Testing](https://github.com/shabbirmai124/Testing-)
+- [The Unyielding Engine](https://github.com/shabbirmai124/The-Unyielding-Engine)
+- [TicketGhor](https://github.com/shabbirmai124/TicketGhor-)
+- [Title AegisLock](https://github.com/shabbirmai124/Title-AegisLock-Concurrency-Flash-Sale-Engine)
+- [TopperTrack](https://github.com/shabbirmai124/TopperTrack)
+- [Umbra Shift](https://github.com/shabbirmai124/Umbra-Shift-Godot4)
+- [Vanguard Strata](https://github.com/shabbirmai124/Vanguard-Strata)
+- [VeltrixHire](https://github.com/shabbirmai124/VeltrixHire-Autonomous-Multi-Tenant-AI-Recruitment-Skill-Verification-SaaS)
+- [VerbiScope](https://github.com/shabbirmai124/VerbiScope)
+- [Watch Store Website](https://github.com/shabbirmai124/Watch-Store-Complete-Website)
+- [WhisperAudit](https://github.com/shabbirmai124/WhisperAudit)
+- [Flappy Bird Pro](https://github.com/shabbirmai124/flappy-bird-pro.github.io)
+- [OmniGuard XAI Engine](https://github.com/shabbirmai124/omniguard-xai-engine)
+- [SyncLedger](https://github.com/shabbirmai124/syncledger-offline-fintech)
+
+</details>
 
 ---
 
